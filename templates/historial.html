@@ -1,0 +1,11 @@
+<h1>Historial de {{ cliente }}</h1>
+
+<ul>
+  {% for t in historial %}
+    <li>{{ t['id'] }} - {{ t['pelicula'] }} - {{ t['fecha'] }}</li>
+  {% else %}
+    <li>No hay tickets para este cliente.</li>
+  {% endfor %}
+</ul>
+
+<a href="{{ url_for('index') }}">Volver</a>
